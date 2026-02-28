@@ -31,15 +31,15 @@ Los actores del sistema son:
 - Usuario
 Persona interesada en consultar información sobre mascotas para conocer cuál se adapta mejor a su estilo de vida. 
 Puede:
-Iniciar sesión.
-Visualizar mascotas.
-Filtrar información.
-Consultar estadísticas.
+1. Iniciar sesión.
+2. Visualizar mascotas.
+3. Filtrar información.
+4. Consultar estadísticas.
 
 - Administrador
 Usuario con permisos especiales que puede:
-Crear, editar y eliminar mascotas.
-Visualizar estadísticas generales.
+1. Crear, editar y eliminar mascotas.
+2. Visualizar estadísticas generales.
 
 ## 2.4 Beneficio de la propuesta
 Petly aporta valor en los siguientes aspectos:
