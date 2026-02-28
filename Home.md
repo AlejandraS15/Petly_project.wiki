@@ -16,6 +16,6 @@ La aplicación permite:
 - Alejandra Suárez Sepúlveda
 
 ## Documentación del proyecto
-- Entregable
-- Guía de Estilo de Programación
-- Reglas de Programación
+- [Entregable](./Entregable)
+- [Guía de Estilo de Programación](./Guia-de-Estilo-de-Programacion)
+- [Reglas de Programación](./Reglas-de-Programacion)
