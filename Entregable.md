@@ -3,7 +3,6 @@
 
 ---
 # 2. Modelo verbal
-Nombre del proyecto: Petly – Aplicación web inteligente para la adopción de mascotas
 
 ## 1. Descripción del proyecto
 Petly es una aplicación web tipo SPA (Single Page Application) desarrollada con Vue.js 3, cuyo propósito es orientar a los usuarios en el proceso de adopción de mascotas mediante la consulta organizada de diferentes animales domésticos y sus características principales.
