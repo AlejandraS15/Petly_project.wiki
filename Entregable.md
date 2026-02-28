@@ -1,17 +1,16 @@
-# Entregable
-## 1. Logo equipo
+# 1. Logo equipo
 
 
 ---
-## 2. Modelo verbal
+# 2. Modelo verbal
 
 
 ---
-## 3. Diagrama de clases
+# 3. Diagrama de clases
 
 
 ---
-## 4. Diagrama de arquitectura
+# 4. Diagrama de arquitectura
 
 
 ---
