@@ -31,10 +31,10 @@ Los actores del sistema son:
 - Usuario
 Persona interesada en consultar información sobre mascotas para conocer cuál se adapta mejor a su estilo de vida. 
 Puede:
-1. Iniciar sesión.
-2. Visualizar mascotas.
-3. Filtrar información.
-4. Consultar estadísticas.
+a. Iniciar sesión.
+b. Visualizar mascotas.
+c. Filtrar información.
+d. Consultar estadísticas.
 
 - Administrador
 Usuario con permisos especiales que puede:
