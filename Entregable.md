@@ -30,6 +30,7 @@ El sistema no incluirá:
 Los actores del sistema son:
 
 **Usuario**
+
 Persona interesada en consultar información sobre mascotas para conocer cuál se adapta mejor a su estilo de vida. 
 Puede:
 - Iniciar sesión.
@@ -38,6 +39,7 @@ Puede:
 - Consultar estadísticas.
 
 **Administrador**
+
 Usuario con permisos especiales que puede:
 - Crear, editar y eliminar mascotas.
 - Visualizar estadísticas generales.
