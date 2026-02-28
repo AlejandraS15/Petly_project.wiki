@@ -28,6 +28,7 @@ El sistema no incluirá:
 
 ## 2.3 Actores involucrados
 Los actores del sistema son:
+
 **Usuario**
 Persona interesada en consultar información sobre mascotas para conocer cuál se adapta mejor a su estilo de vida. 
 Puede:
