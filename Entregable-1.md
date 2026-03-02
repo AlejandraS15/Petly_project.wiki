@@ -1,5 +1,5 @@
 # 1. Logo equipo
-
+<img width="300" height="300" alt="LOGO" src="https://github.com/user-attachments/assets/3adae5ff-c597-43e4-a017-8165d673a45d" />
 
 ---
 # 2. Modelo verbal
@@ -63,7 +63,7 @@ Desde el punto de vista académico, el proyecto permite aplicar:
 
 ---
 # 3. Diagrama de clases
-<img width="1479" height="1337" alt="DiagramaClases" src="https://github.com/user-attachments/assets/c606f954-dfad-4eaa-8329-b02c659b62e6" />
+<img width="650" height="540" alt="DiagramaClases" src="https://github.com/user-attachments/assets/c606f954-dfad-4eaa-8329-b02c659b62e6" />
 
 
 ---
