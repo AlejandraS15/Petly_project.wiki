@@ -16,6 +16,7 @@ La aplicación permite:
 - Alejandra Suárez Sepúlveda
 
 ## Documentación del proyecto
+- El [Backlog](https://github.com/users/AlejandraS15/projects/7) contiene las paginas definidas para el proyecto, cada una contine los criterios de aceptación y el integrante del equipo responsable de esa pagina.
 - [Entregable](./Entregable)
 - [Guía de Estilo de Programación](./Guia-de-Estilo-de-Programacion)
 - [Reglas de Programación](./Reglas-de-Programacion)
