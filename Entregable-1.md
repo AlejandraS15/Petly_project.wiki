@@ -5,7 +5,8 @@
 # 2. Modelo verbal
 
 ## 2.1 Descripción del proyecto
-Petly es una aplicación web tipo SPA (Single Page Application) desarrollada con Vue.js 3, cuyo propósito es orientar a los usuarios en el proceso de adopción de mascotas mediante la consulta organizada de diferentes animales domésticos y sus características principales.
+Petly es una aplicación web tipo SPA (Single Page Application) desarrollada con Vue.js 3, cuyo propósito es informar a los usuarios sobre datos importantes de los animales para seguir un mejor proceso de adopción de mascotas mediante la consulta organizada de diferentes animales domésticos y sus características principales.
+
 
 La plataforma permite explorar distintas mascotas (como perros, gatos, aves, etc.), visualizar información relevante como tamaño, esperanza de vida, nivel de energía, cuidados necesarios y compatibilidad con distintos estilos de vida. De esta manera, el sistema busca ayudar a los usuarios a tomar decisiones responsables e informadas al momento de adoptar.
 
@@ -62,6 +63,7 @@ Desde el punto de vista académico, el proyecto permite aplicar:
 
 ---
 # 3. Diagrama de clases
+<img width="1479" height="1337" alt="DiagramaClases" src="https://github.com/user-attachments/assets/c606f954-dfad-4eaa-8329-b02c659b62e6" />
 
 
 ---
