@@ -1,11 +1,11 @@
-# 🎨 Guía de Estilo de Programación – Petly SPA
+# Guía de Estilo de Programación – Petly SPA
 
 Esta guía define las reglas de formato, tipado y organización del código.  
 Es obligatoria para todo el equipo.
 
 ---
 
-## 1️⃣ Herramientas Oficiales del Proyecto
+## 1️. Herramientas Oficiales del Proyecto
 
 El proyecto utiliza:
 
@@ -23,7 +23,7 @@ Estas herramientas garantizan:
 
 ---
 
-## 2️⃣ Prettier (Formato Automático)
+## 2️. Prettier (Formato Automático)
 
 ### ¿Qué hace?
 
@@ -39,10 +39,10 @@ Siempre antes de hacer commit.
 ### Ejecutar:
 
 ```bash
-npm run format
+npm run format```
 
 
-## 3️⃣ ESLint (Calidad y Buenas Prácticas)
+## 3️. ESLint (Calidad y Buenas Prácticas)
 
 ### ¿Qué valida?
 
@@ -55,9 +55,10 @@ npm run format
 ### Ejecutar:
 
 ```bash
-npm run lint
+npm run lint```
 
-4️⃣ Convenciones de Nombres
+
+## 4️. Convenciones de Nombres
 Variables
 
 camelCase
@@ -93,7 +94,8 @@ Ejemplo:
 
 userInterface.ts
 petInterface.ts
-5️⃣ Tipado Obligatorio
+
+##5️. Tipado Obligatorio
 
 Todas las funciones deben definir:
 
@@ -112,7 +114,8 @@ function getPetById(id: number): PetInterface | undefined {
 No es necesario tipar valores obvios:
 
 const count = 5;
-6️⃣ Roles Tipados
+
+## 6️. Roles Tipados
 
 Los roles deben definirse como type:
 
@@ -120,7 +123,7 @@ export type Role = "admin" | "user" | "guest";
 
 No se permiten strings sueltos como "Admin" o "usuario".
 
-7️⃣ Organización de Imports
+## 7️. Organización de Imports
 
 Reglas obligatorias:
 
@@ -141,7 +144,8 @@ import { defineStore } from "pinia";
 // Internal
 import type { UserInterface } from "@/interfaces/userInterface";
 import { UserService } from "@/services/userService";
-8️⃣ Estructura del Proyecto
+
+## 8️. Estructura del Proyecto
 src/
  ├─ interfaces/
  ├─ services/
@@ -150,7 +154,8 @@ src/
  ├─ views/
  ├─ router/
  ├─ utils/
-9️⃣ Datos Dummy (Obligatorio)
+
+## 9️. Datos Dummy (Obligatorio)
 
 Al cargar la aplicación por primera vez:
 
@@ -160,7 +165,7 @@ Deben almacenarse en LocalStorage.
 
 Deben permitir probar CRUD inmediatamente.
 
-🔟 Antes de hacer Push
+## 10. Antes de hacer Push
 
 Siempre ejecutar:
 
