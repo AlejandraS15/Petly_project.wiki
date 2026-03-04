@@ -13,9 +13,13 @@ El objetivo es mantener consistencia, tipado fuerte, arquitectura clara y códig
 Toda nueva funcionalidad debe respetar la siguiente estructura:
 
 src/
+
 ├── assets/
+
 ├── components/
+
 ├── dtos/
+
 ├── interfaces/
 ├── router/
 ├── services/
@@ -37,9 +41,9 @@ Cada entidad (por ejemplo: Pet, User, Species, etc.) debe tener obligatoriamente
 
 - Todo el proyecto debe usar **TypeScript**.
 - Todas las funciones deben definir tipo de parámetros y tipo de retorno.
-- Las funciones deben declararse con 'function'.
-- No usar 'any' salvo justificación técnica documentada.
-- Toda variable de entorno debe estar en '.env'.
+- Las funciones deben declararse con `function`.
+- No usar `any` salvo justificación técnica documentada.
+- Toda variable de entorno debe estar en `.env`.
 - No hardcodear URLs ni configuraciones.
 - Usar imports con alias `@/`.
 - El código debe pasar Prettier antes de hacer commit.
@@ -51,7 +55,7 @@ Cada entidad (por ejemplo: Pet, User, Species, etc.) debe tener obligatoriamente
   - Variables
   - Reactive Variables
   - Selectors
-- Los objetos deben definirse con 'const'.
+- Los objetos deben definirse con `const`.
 
 ---
 
