@@ -25,14 +25,14 @@ Estas herramientas garantizan:
 
 ## 2️. Prettier (Formato Automático)
 
-** ¿Qué hace? **
+**¿Qué hace?**
 
 - Indentación automática
 - Uso consistente de comillas
 - Organización de líneas
 - Espaciado uniforme
 
-** ¿Cuándo usarlo? **
+**¿Cuándo usarlo?**
 
 Siempre antes de hacer commit.
 
