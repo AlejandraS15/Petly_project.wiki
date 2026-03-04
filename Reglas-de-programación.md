@@ -18,13 +18,17 @@ src/
 
 ├── components/
 
-├── dtos/
-
+├── dtos/ 
 ├── interfaces/
+
 ├── router/
+
 ├── services/
+
 ├── stores/
+
 ├── utils/
+
 └── views/
 
 Cada entidad (por ejemplo: Pet, User, Species, etc.) debe tener obligatoriamente:
