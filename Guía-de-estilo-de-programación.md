@@ -39,7 +39,8 @@ Siempre antes de hacer commit.
 ### Ejecutar:
 
 ```bash
-npm run format```
+npm run format
+```
 
 
 ## 3️. ESLint (Calidad y Buenas Prácticas)
@@ -55,8 +56,8 @@ npm run format```
 ### Ejecutar:
 
 ```bash
-npm run lint```
-
+npm run lint
+```
 
 ## 4️. Convenciones de Nombres
 Variables
