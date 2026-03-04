@@ -12,25 +12,18 @@ El objetivo es mantener consistencia, tipado fuerte, arquitectura clara y códig
 
 Toda nueva funcionalidad debe respetar la siguiente estructura:
 
+```text
 src/
-
 ├── assets/
-
 ├── components/
-
-├── dtos/ 
-
+├── dtos/
 ├── interfaces/
-
 ├── router/
-
 ├── services/
-
 ├── stores/
-
 ├── utils/
-
 └── views/
+```
 
 Cada entidad (por ejemplo: Pet, User, Species, etc.) debe tener obligatoriamente:
 
