@@ -68,6 +68,8 @@ Ejemplo:
 petName
 lifeExpectancy
 isAdopted
+
+
 Componentes
 
 PascalCase
@@ -76,6 +78,8 @@ Ejemplo:
 PetCard.vue
 PetTable.vue
 StatisticsChart.vue
+
+
 Views
 
 PascalCase + View
@@ -84,6 +88,8 @@ Ejemplo:
 HomeView.vue
 LoginView.vue
 AdminDashboardView.vue
+
+
 Interfaces
 
 PascalCase + Interface
@@ -93,8 +99,8 @@ src/interfaces/
 
 Ejemplo:
 
-userInterface.ts
-petInterface.ts
+UserInterface.ts
+PetInterface.ts
 
 ##5️. Tipado Obligatorio
 
