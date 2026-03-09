@@ -102,8 +102,8 @@ Ejemplo:
 UserInterface.ts
 PetInterface.ts
 
-##5️. Tipado Obligatorio
-
+## 5️. Tipado Obligatorio
+   
 Todas las funciones deben definir:
 
 Tipo de parámetros
