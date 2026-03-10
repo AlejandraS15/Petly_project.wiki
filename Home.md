@@ -1,22 +1,33 @@
-# Petly
+#Petly
 
-## Descripción de la aplicación
-Petly es una aplicación web tipo SPA desarrollada con Vue.js 3 que permite a los usuarios consultar información detallada sobre diferentes mascotas domésticas con el fin de tomar decisiones responsables al momento de adoptar.
+## Application description
 
-La aplicación permite:
-- Visualizar mascotas y sus características.
-- Filtrar información por criterios como tamaño o tipo.
-- Analizar estadísticas mediante gráficos.
-- Gestionar información desde un rol administrador.
+Petly is a SPA-type web application developed with Vue.js 3 that allows users to consult detailed information about different pets in order to make responsible decisions when adopting.
 
+The application allows:
 
-## Integrantes del equipo
+- Visualize pets and their characteristics.
+
+- Filter information by criteria such as size or type.
+
+- Analyze statistics using graphs.
+
+- Manage information from an administrator role.
+
+## Team members
+
 - Camila Vélez García
+
 - Alejandro Arteaga Herrera
+
 - Alejandra Suárez Sepúlveda
 
-## Documentación del proyecto
-- El [Backlog](https://github.com/users/AlejandraS15/projects/7) contiene las paginas definidas para el proyecto, cada una contine los criterios de aceptación y el integrante del equipo responsable de esa pagina.
-- [Entregable](./Entregable)
-- [Guía de Estilo de Programación](./Guia-de-Estilo-de-Programacion)
-- [Reglas de Programación](./Reglas-de-Programacion)
+## Project documentation
+
+- The [Backlog](https://github.com/users/AlejandraS15/projects/7) contains the pages defined for the project, each containing the acceptance criteria and the member of the team responsible for that page.
+
+- [Deliverable](./Entregable)
+
+- [Programming Style Guide](./Guia-de-Estilo-de-Programacion)
+
+- [Programming Rules](./Reglas-de-Programacion)
