@@ -28,6 +28,6 @@ The application allows:
 
 - [Deliverable](./Deliverable-1)
 
-- [Programming Style Guide](./Guia-de-Estilo-de-Programacion)
+- [Programming Style Guide](./Programming-Style-Guide)
 
-- [Programming Rules](./Reglas-de-Programacion)
+- [Programming Rules](./Programming-Rules)
