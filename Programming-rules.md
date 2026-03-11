@@ -50,7 +50,7 @@ Each entity (for example: Pet, User, Species, etc.) must have:
 
 ---
 
-#2. General Rules
+# 2. General Rules
 
 - The entire project must use **TypeScript**.
 
@@ -88,7 +88,7 @@ Each entity (for example: Pet, User, Species, etc.) must have:
 
 ---
 
-#3. Rules for Routes
+# 3. Rules for Routes
 
 - Every route must be associated with a view.
 
@@ -104,7 +104,7 @@ Each entity (for example: Pet, User, Species, etc.) must have:
 
 ---
 
-#3. Rules for Views
+# 4. Rules for Views
 
 - All views must be Single File Components (SFC).
 
@@ -122,7 +122,7 @@ Each entity (for example: Pet, User, Species, etc.) must have:
 
 ---
 
-#4. Rules for Components
+# 5. Rules for Components
 
 - Use PascalCase in names (eg: PetCard.vue).
 
@@ -136,7 +136,7 @@ Each entity (for example: Pet, User, Species, etc.) must have:
 
 ---
 
-#5. Rules for Interfaces
+# 6. Rules for Interfaces
 
 - Each entity must have its own interface.
 
@@ -148,7 +148,7 @@ Each entity (for example: Pet, User, Species, etc.) must have:
 
 ---
 
-#6. Rules for DTOs
+# 7. Rules for DTOs
 
 - Define structure for creation or update.
 
@@ -162,7 +162,7 @@ Each entity (for example: Pet, User, Species, etc.) must have:
 
 ---
 
-#7. Rules for Services
+# 8. Rules for Services
 
 - Always typed methods.
 
@@ -178,7 +178,7 @@ Each entity (for example: Pet, User, Species, etc.) must have:
 
 ---
 
-#8. Rules for Stores
+# 9. Rules for Stores
 
 - Each entity must have its Store.
 
@@ -192,7 +192,7 @@ Each entity (for example: Pet, User, Species, etc.) must have:
 
 ---
 
-#9. Rules for Seeders
+# 10. Rules for Seeders
 
 - Each entity must have a seeder.
 
@@ -204,7 +204,7 @@ Each entity (for example: Pet, User, Species, etc.) must have:
 
 ---
 
-#10. Appointment Standards
+# 11. Appointment Standards
 
 | Element | Convention | Correct Example |
 
