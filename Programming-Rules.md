@@ -36,17 +36,6 @@ src/
 
 ```
 
-Each entity (for example: Pet, User, Species, etc.) must have:
-
-- Interface
-
-- DTO (if applicable)
-
-- Service
-
-- Store
-
-- Seeder
 
 ---
 
