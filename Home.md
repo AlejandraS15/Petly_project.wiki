@@ -26,7 +26,7 @@ The application allows:
 
 - The [Backlog](https://github.com/users/AlejandraS15/projects/7) contains the pages defined for the project, each containing the acceptance criteria and the member of the team responsible for that page.
 
-- [Deliverable](./Entregable)
+- [Deliverable](./Deliverable-1)
 
 - [Programming Style Guide](./Guia-de-Estilo-de-Programacion)
 
