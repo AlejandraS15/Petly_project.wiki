@@ -195,27 +195,18 @@ src/
 
 # 11. Appointment Standards
 
-| Element | Convention | Correct Example |
+| Element     | Convention                 | Correct Example |
+|-------------|----------------------------|-----------------|
+| Classes     | PascalCase                 | PetService      |
+| Interfaces  | PascalCase + Interface     | PetInterface    |
+| DTOs        | PascalCase + DTO           | CreatePetDTO    |
+| Variables   | camelCase                  | selectedPet     |
+| Functions   | camelCase                  | getPets         |
+| Components  | PascalCase                 | PetCard.vue     |
+| Routes      | dot notation               | pets.create     |
+| Folders     | lowercase                  | services        |
+| Stores      | camelCase + store          | petStore.ts     |
 
-|---------------|--------------------------------------------------------------------------------------
-
-| Classes | PascalCase | PetService |
-
-| Interfaces | PascalCase + Interface | PetInterface |
-
-| DTOs | PascalCase + DTO | CreatePetDTO |
-
-| Variables | camelCase | selectedPet |
-
-| Functions | camelCase | getPets |
-
-| Components | PascalCase | PetCard.vue |
-
-| Routes | dot notation | pets.create |
-
-| Folders | lowercase | services |
-
-| Stores | camelCase + store | petStore.ts |
 
 ---
 
