@@ -30,8 +30,6 @@ src/
 
 ├── stores/
 
-├── useful/
-
 └── views/
 
 ```
