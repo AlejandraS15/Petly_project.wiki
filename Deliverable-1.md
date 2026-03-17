@@ -95,7 +95,7 @@ From an academic point of view, the project allows to apply:
 
 ---
 # 4. Architecture diagram
-<img width="6684" height="500" alt="image" src="https://github.com/user-attachments/assets/39df35e2-8686-4cfe-b425-1eca60c425b1" />
+<img width="6684" height="600" alt="image" src="https://github.com/user-attachments/assets/39df35e2-8686-4cfe-b425-1eca60c425b1" />
 
 
 ---
